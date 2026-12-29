@@ -1,0 +1,28 @@
+=== Dataset Summary ===
+Number of samples: 392
+Target: mpg
+Features: displacement, horsepower, weight, acceleration, model_year, origin
+
+=== Correlations with MPG ===
+mpg             1.000000
+model_year      0.580541
+origin          0.565209
+acceleration    0.423329
+cylinders      -0.777618
+horsepower     -0.778427
+displacement   -0.805127
+weight         -0.832244
+
+=== Origin Distribution ===
+origin
+1    245
+2     68
+3     79
+
+=== Cylinder Distribution ===
+cylinders
+3      4
+4    199
+5      3
+6     83
+8    103

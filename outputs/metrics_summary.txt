@@ -1,0 +1,25 @@
+=== Regression Results ===
+Dataset file: auto-mpg.data
+Number of samples: 392
+Target: mpg
+Features: displacement, horsepower, weight, acceleration, model_year, origin
+
+=== Hyperparameters ===
+Test ratio: 0.2
+Hidden units: 24
+Learning rate (alpha): 0.08
+Epochs: 12000
+Random seed: 42
+Final training loss (L): 0.003799
+
+=== Training Performance ===
+MSE: 10.741081
+RMSE: 3.277359
+MAE: 2.462152
+R2: 0.818020
+
+=== Test Performance ===
+MSE: 14.728017
+RMSE: 3.837710
+MAE: 2.673993
+R2: 0.767009
